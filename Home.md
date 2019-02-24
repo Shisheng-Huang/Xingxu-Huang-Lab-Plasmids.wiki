@@ -1,1 +1,2 @@
-List of Xingxu Huang Lab Plasmids:
+Statement:
+This repository is for internal use only.
