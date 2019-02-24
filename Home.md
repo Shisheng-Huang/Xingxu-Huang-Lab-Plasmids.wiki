@@ -1,2 +1,1 @@
-Statement:
-This repository is for internal use only.
+Statement: This repository is for internal use only.
